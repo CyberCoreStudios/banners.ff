@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Banners Free Fire</title>
+    <link rel="icon" type="image/png" href="../images/FF_SHORT_LOGO.png" />
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="../index.html">
+                        <img src="../images/FF_SHORT_LOGO.png" alt="Banners FF Logo" class="logo-img">
+                    </a>
+                </div>
+                
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="../index.html" class="nav-link">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle">
+                                Nation
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a href="../countries/brazil.html" class="dropdown-link">Brazil</a></li>
+                                <li><a href="../countries/india.html" class="dropdown-link">India</a></li>
+                                <li><a href="../countries/indonesia.html" class="dropdown-link">Indonesia</a></li>
+                                <li><a href="../countries/pakistan.html" class="dropdown-link">Pakistan</a></li>
+                                <li><a href="../countries/singapore.html" class="dropdown-link">Singapore</a></li>
+                                <li><a href="../countries/taiwan.html" class="dropdown-link">Taiwan</a></li>
+                                <li><a href="../countries/thailand.html" class="dropdown-link">Thailand</a></li>
+                                <li><a href="../countries/vietnam.html" class="dropdown-link">Vietnam</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="admin.html" class="nav-link login-btn active">
+                                <i class="fas fa-cog"></i> Admin
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Login Section -->
+        <section id="login-section" class="section active">
+            <div class="container">
+                <div class="login-container">
+                    <div class="login-form">
+                        <h2 class="login-title">Login Admin</h2>
+                        <form id="admin-login-form">
+                            <div class="form-group">
+                                <label for="username">Username</label>
+                                <input type="text" id="username" name="username" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="password">Key Access</label>
+                                <input type="password" id="password" name="password" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">Login</button>
+                        </form>
+                        <div id="login-error" class="error-message" style="display: none;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admin Dashboard Section -->
+        <section id="admin-section" class="section" style="display: none;">
+            <div class="container">
+                <div class="admin-header">
+                    <h2 class="admin-title">Admin Dashboard</h2>
+                    <button id="logout-btn" class="btn btn-secondary">Logout</button>
+                </div>
+                
+                <div class="admin-controls">
+                    <div class="add-poster-form">
+                        <h3>Add New Poster</h3>
+                        <form id="add-poster-form">
+                            <div class="form-group">
+                                <label for="poster-url">URL Image</label>
+                                <input type="url" id="poster-url" name="poster-url" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="poster-country">Country</label>
+                                <select id="poster-country" name="poster-country" required>
+                                    <option value="">Select Country</option>
+                                    <option value="brazil">Brazil</option>
+                                    <option value="india">India</option>
+                                    <option value="indonesia">Indonesia</option>
+                                    <option value="pakistan">Pakistan</option>
+                                    <option value="singapore">Singapore</option>
+                                    <option value="taiwan">Taiwan</option>
+                                    <option value="thailand">Thailand</option>
+                                    <option value="vietnam">Vietnam</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="poster-date">Date (YYYY-MM-DD)</label>
+                                <input type="date" id="poster-date" name="poster-date" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Add Poster</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Quick Links to Countries -->
+                <div class="admin-links">
+                    <h3>Manage By Country</h3>
+                    <div class="country-links">
+                        <a href="../countries/brazil.html" class="btn btn-secondary">Brazil</a>
+                        <a href="../countries/india.html" class="btn btn-secondary">India</a>
+                        <a href="../countries/indonesia.html" class="btn btn-secondary">Indonesia</a>
+                        <a href="../countries/pakistan.html" class="btn btn-secondary">Pakistan</a>
+                        <a href="../countries/singapore.html" class="btn btn-secondary">Singapore</a>
+                        <a href="../countries/taiwan.html" class="btn btn-secondary">Taiwan</a>
+                        <a href="../countries/thailand.html" class="btn btn-secondary">Thailand</a>
+                        <a href="../countries/vietnam.html" class="btn btn-secondary">Vietnam</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Website Copyright Belongs To BlazeHunter.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="../js/firebase-config.js"></script>
+    <script src="../js/shared.js"></script>
+    <script src="../js/script.js"></script>
+    <script>
+        // Admin page specific functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if already logged in
+            const savedUser = localStorage.getItem('currentUser');
+            if (savedUser) {
+                showAdminSection();
+            }
+
+            // Login form
+            const adminLoginForm = document.getElementById('admin-login-form');
+            if (adminLoginForm) {
+                adminLoginForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const username = document.getElementById('username').value;
+                    const password = document.getElementById('password').value;
+                    
+                    if (username === ADMIN_CREDENTIALS.username && password === ADMIN_CREDENTIALS.password) {
+                        // Login successful
+                        localStorage.setItem('currentUser', JSON.stringify({ username, isAdmin: true }));
+                        showMessage('Login successful!', 'success');
+                        showAdminSection();
+                    } else {
+                        showMessage('Username or password is incorrect!', 'error');
+                    }
+                });
+            }
+
+            // Logout button
+            const logoutBtn = document.getElementById('logout-btn');
+            if (logoutBtn) {
+                logoutBtn.addEventListener('click', function() {
+                    localStorage.removeItem('currentUser');
+                    showMessage('Logout successful!', 'success');
+                    showLoginSection();
+                });
+            }
+
+            // Add poster form
+            const addPosterForm = document.getElementById('add-poster-form');
+            if (addPosterForm) {
+                // Set default date to today
+                const dateInput = document.getElementById('poster-date');
+                if (dateInput) {
+                    dateInput.value = new Date().toISOString().split('T')[0];
+                }
+                
+                addPosterForm.addEventListener('submit', async function(e) {
+                    e.preventDefault();
+                    
+                    const url = document.getElementById('poster-url').value;
+                    const country = document.getElementById('poster-country').value;
+                    const date = document.getElementById('poster-date').value;
+                    
+                    if (!url || !country || !date) {
+                        showMessage('Please fill in all information!', 'error');
+                        return;
+                    }
+                    
+                    try {
+                        if (window.firebase) {
+                            // Add to Firebase
+                            const { db, collection, addDoc } = window.firebase;
+                            const docRef = await addDoc(collection(db, 'posters'), {
+                                url: url,
+                                country: country,
+                                date: date,
+                                createdAt: new Date().toISOString()
+                            });
+                            
+                            // Add to local data with Firebase ID
+                            if (!posterData[country]) {
+                                posterData[country] = [];
+                            }
+                            posterData[country].push({ 
+                                id: docRef.id,
+                                url: url, 
+                                date: date 
+                            });
+                            
+                            console.log('Poster added to Firebase with ID:', docRef.id);
+                        } else {
+                            // Fallback to localStorage
+                            if (!posterData[country]) {
+                                posterData[country] = [];
+                            }
+                            posterData[country].push({ url: url, date: date });
+                            savePosterDataToLocalStorage();
+                        }
+                        
+                        // Clear form
+                        addPosterForm.reset();
+                        dateInput.value = new Date().toISOString().split('T')[0];
+                        
+                        showMessage('Add poster successfully!', 'success');
+                        
+                        // Reload current page's grid
+                        const currentPage = getCurrentPageCountry();
+                        if (currentPage) {
+                            loadPosterGrid(currentPage);
+                        }
+                    } catch (error) {
+                        console.error('Error adding poster:', error);
+                        showMessage('Error adding poster!', 'error');
+                    }
+                });
+            }
+        });
+
+        function showAdminSection() {
+            document.getElementById('login-section').style.display = 'none';
+            document.getElementById('admin-section').style.display = 'block';
+        }
+
+        function showLoginSection() {
+            document.getElementById('login-section').style.display = 'block';
+            document.getElementById('admin-section').style.display = 'none';
+        }
+    </script>
+    
+    <!-- Import Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-storage.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+    
+    <!-- Import custom JS -->
+    <script src="../js/firebase-config.js"></script>
+    <script src="../js/shared.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>

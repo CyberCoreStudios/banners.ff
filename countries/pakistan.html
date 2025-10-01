@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banners Pakistan - Banners Free Fire</title>
+    <link rel="icon" type="image/png" href="../images/FF_SHORT_LOGO.png"/>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="../index.html">
+                        <img src="../images/FF_SHORT_LOGO.png" alt="Banners FF Logo" class="logo-img">
+                    </a>
+                </div>
+                
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="../index.html" class="nav-link">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle active">
+                                Nation
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a href="brazil.html" class="dropdown-link">Brazil</a></li>
+                                <li><a href="india.html" class="dropdown-link">India</a></li>
+                                <li><a href="indonesia.html" class="dropdown-link">Indonesia</a></li>
+                                <li><a href="pakistan.html" class="dropdown-link active">Pakistan</a></li>
+                                <li><a href="singapore.html" class="dropdown-link">Singapore</a></li>
+                                <li><a href="taiwan.html" class="dropdown-link">Taiwan</a></li>
+                                <li><a href="thailand.html" class="dropdown-link">Thailand</a></li>
+                                <li><a href="vietnam.html" class="dropdown-link">Vietnam</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="../pages/contact.html" class="nav-link">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="../pages/admin.html" class="nav-link login-btn">
+                                <i class="fas fa-sign-in-alt"></i> Admin
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Pakistan Section -->
+        <section class="section active">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Banners Pakistan</h2>
+                    <p class="section-subtitle">Banners Free Fire From The Community Of Pakistan</p>
+                </div>
+                <div class="poster-grid" id="pakistan-grid">
+                    <!-- Posters will be loaded here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Banners Demo. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="../js/firebase-config.js"></script>
+    <script src="../js/shared.js"></script>
+    <script>
+        // Load Pakistan posters
+        document.addEventListener('DOMContentLoaded', function() {
+            loadPosterGrid('pakistan');
+        });
+    </script>
+</body>
+</html>
